@@ -1,1 +1,1 @@
-Welcome to the KEST2LG05DU-Lokaverkefni-2019 project diary!
+This is the Project Diary!
